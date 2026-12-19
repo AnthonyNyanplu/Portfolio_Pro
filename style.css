@@ -34,6 +34,7 @@ html {
 
 /* Responsive typographic scale */
 h1 { font-size: clamp(1.6rem, 2.6vw, 2.4rem); margin: 0 0 0.5rem 0; }
+.header-content .header-education { font-size: clamp(1.15rem, 2vw, 1.7rem); line-height: 1.2; }
 h2 { font-size: clamp(1.25rem, 2.0vw, 1.6rem); margin: 0 0 0.5rem 0; }
 h3 { font-size: clamp(1.05rem, 1.6vw, 1.1rem); margin: 0; }
 
