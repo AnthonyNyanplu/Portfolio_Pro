@@ -79,6 +79,215 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Power Electronics gallery: rotate only while the project is being viewed.
+(() => {
+  const intervalMs = 3000;
+  function initialize(article) {
+    if (article.dataset.peReady === "true") return;
+    const gallery = article.querySelector(".pe-photos");
+    const feature = article.querySelector(".pe-feature-img");
+    const link = article.querySelector(".pe-feature-link");
+    const caption = article.querySelector(".pe-caption-text");
+    const toggle = article.querySelector(".pe-slideshow-toggle");
+    const thumbs = Array.from(article.querySelectorAll(".pe-thumb"));
+    if (!gallery || !feature || !link || !caption || !toggle || thumbs.length < 2) return;
+    article.dataset.peReady = "true";
+    let index = 0;
+    let timer = null;
+    let paused = false;
+    function show(next) {
+      index = (next + thumbs.length) % thumbs.length;
+      const thumb = thumbs[index];
+      const image = thumb.querySelector("img");
+      feature.src = image.src;
+      feature.alt = thumb.dataset.peAlt || image.alt;
+      link.href = thumb.href;
+      caption.textContent = thumb.dataset.peCaption || image.alt;
+      thumbs.forEach((item, i) => i === index ? item.setAttribute("aria-current", "true") : item.removeAttribute("aria-current"));
+    }
+    function play() {
+      if (timer || paused) return;
+      timer = window.setInterval(() => show(index + 1), intervalMs);
+    }
+    function stop() {
+      if (!timer) return;
+      window.clearInterval(timer);
+      timer = null;
+    }
+    thumbs.forEach((thumb, i) => thumb.addEventListener("click", event => {
+      if (event.target === thumb.querySelector("img")) return;
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      paused = true;
+      stop();
+      show(i);
+      toggle.textContent = "Play";
+    }));
+    toggle.addEventListener("click", () => {
+      paused = !paused;
+      toggle.textContent = paused ? "Play" : "Pause";
+      paused ? stop() : play();
+    });
+    article.addEventListener("pointerenter", event => { if (event.pointerType !== "touch") play(); });
+    article.addEventListener("pointerleave", event => { if (event.pointerType !== "touch") stop(); });
+    toggle.hidden = false;
+  }
+  function initializeAll() { document.querySelectorAll(".pe-project").forEach(initialize); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initializeAll, { once: true });
+  else initializeAll();
+})();
+
+// Semiconductor fabrication gallery: autoplay while the project is in view.
+(() => {
+  const slideIntervalMs = 3000;
+
+  function initialize(article) {
+    if (article.dataset.icCarouselReady === 'true') return;
+
+    const gallery = article.querySelector('.ic-photos');
+    const feature = article.querySelector('.ic-feature-img');
+    const link = article.querySelector('.ic-feature-link');
+    const caption = article.querySelector('.ic-caption-text');
+    const toggle = article.querySelector('.ic-slideshow-toggle');
+    const thumbs = Array.from(article.querySelectorAll('.ic-thumb'));
+
+    if (!gallery || !feature || !link || !caption || !toggle || thumbs.length < 2) return;
+    article.dataset.icCarouselReady = 'true';
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const touchOnly = window.matchMedia('(any-hover: none)');
+    let index = Math.max(0, thumbs.findIndex(thumb => thumb.getAttribute('aria-current') === 'true'));
+    let hovering = !touchOnly.matches && article.matches(':hover');
+    let touchVisible = false;
+    let paused = reducedMotion.matches;
+    let timer = null;
+
+    const preloaded = thumbs.map(thumb => {
+      const image = new Image();
+      image.src = thumb.querySelector('img').src;
+      return image;
+    });
+
+    function showSlide(nextIndex) {
+      index = (nextIndex + thumbs.length) % thumbs.length;
+      const thumb = thumbs[index];
+      const image = thumb.querySelector('img');
+
+      feature.src = preloaded[index].src;
+      feature.alt = thumb.dataset.icAlt || image.alt;
+      link.href = thumb.href;
+      link.setAttribute('aria-label', `View full-size ${thumb.dataset.icCaption || image.alt}`);
+      caption.textContent = thumb.dataset.icCaption || image.alt;
+      thumbs.forEach((item, itemIndex) => {
+        if (itemIndex === index) item.setAttribute('aria-current', 'true');
+        else item.removeAttribute('aria-current');
+      });
+    }
+
+    function synchronizePlayback() {
+      const viewing = hovering || (touchOnly.matches && touchVisible);
+      const shouldPlay = viewing && !paused && !document.hidden;
+
+      if (shouldPlay && timer === null) {
+        timer = window.setInterval(() => showSlide(index + 1), slideIntervalMs);
+      } else if (!shouldPlay && timer !== null) {
+        window.clearInterval(timer);
+        timer = null;
+      }
+
+      caption.setAttribute('aria-live', timer !== null ? 'off' : 'polite');
+      toggle.textContent = paused ? 'Play' : 'Pause';
+      toggle.setAttribute('aria-label', paused ? 'Enable slideshow autoplay' : 'Pause slideshow autoplay');
+      toggle.setAttribute('aria-pressed', String(paused));
+    }
+
+    article.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'touch') return;
+      hovering = true;
+      synchronizePlayback();
+    });
+    article.addEventListener('pointerleave', event => {
+      if (event.pointerType === 'touch') return;
+      hovering = false;
+      synchronizePlayback();
+    });
+
+    thumbs.forEach((thumb, thumbIndex) => {
+      thumb.addEventListener('click', event => {
+        if (event.target === thumb.querySelector('img') || event.detail === 0) return;
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        paused = true;
+        synchronizePlayback();
+        showSlide(thumbIndex);
+      });
+    });
+
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      synchronizePlayback();
+    });
+
+    gallery.addEventListener('focusin', event => {
+      if (event.target !== toggle && event.target.matches(':focus-visible')) {
+        paused = true;
+        synchronizePlayback();
+      }
+    });
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        const entry = entries[0];
+        touchVisible = entry.isIntersecting && entry.intersectionRatio >= 0.5;
+        synchronizePlayback();
+      }, { threshold: [0, 0.5] });
+      observer.observe(gallery);
+    }
+
+    document.addEventListener('visibilitychange', synchronizePlayback);
+    if (typeof reducedMotion.addEventListener === 'function') {
+      reducedMotion.addEventListener('change', event => {
+        if (event.matches) paused = true;
+        synchronizePlayback();
+      });
+      touchOnly.addEventListener('change', () => {
+        if (touchOnly.matches) hovering = false;
+        synchronizePlayback();
+      });
+    }
+
+    toggle.hidden = false;
+    synchronizePlayback();
+  }
+
+  function initializeAll() {
+    document.querySelectorAll('.ic-project').forEach(initialize);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initializeAll, { once: true });
+  } else {
+    initializeAll();
+  }
+})();
+
+// Make project images open their full-size source without changing existing links.
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('#projects img').forEach(image => {
+    if (image.closest('a')) return;
+
+    const link = document.createElement('a');
+    link.className = 'project-image-link';
+    link.href = image.currentSrc || image.src;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.setAttribute('aria-label', `Open full-size image: ${image.alt || 'project image'}`);
+
+    image.parentNode.insertBefore(link, image);
+    link.appendChild(image);
+  });
+});
+
 // Optional helper for future resume-download analytics or accessibility actions.
 document.addEventListener('click', event => {
   const target = event.target;

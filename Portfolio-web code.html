@@ -41,9 +41,9 @@
       <div class="gallery-grid">
         <img src="Exp-background1.png" alt="Project Photo 1" style="max-width:200px; margin:10px; width: auto;" />
         <img src="TE-pic1.png" alt="Project Photo 2" style="max-width:200px; margin:10px; width: auto;" />
-        <img src="B1.JPG" alt="Project Photo 3" style="max-width:200px; margin:10px; width: auto;" />
         <img src="Exp.JPG" alt="Project Photo 4" style="max-width:200px; margin:10px; width: auto;" />
-        <img src="B5.JPG"  alt="Project Photo 5" style="max-width:200px; margin:10px; width: auto;" />
+         <img src="pic2.png" alt="Electronics prototyping bench with test equipment and a circuit prototype" style="max-width:200px; margin:10px; width: auto;" />
+        <img src="Fabrication/IC_PPE.jpg" alt="Cleanroom PPE worn during IC fabrication" style="max-width:200px; margin:10px; width: auto;" />
          <img src="B4.JPG" alt="Project Photo 6" style="max-width:200px; margin:10px; width: auto;" />
         <!-- Add more images as needed -->
       </div>
@@ -53,6 +53,7 @@
 <section id="experience">
   <h2 class="eyebrowH">Professional Experience</h2>
   <div class="company-logos-row" style="display: flex; justify-content: left; align-items: center; gap: 2.5rem; margin: 1.5rem 0;">
+  <img src="handshake-logo.png" alt="Handshake AI" style="height: 62px; width: auto;" />
   <img src="TE Connectivity logo.png" alt="TE Connectivity" style="height: 62px; width: auto;" />
   <img src="Medtronic logo.png" alt="Medtronic" style="height: 62px; width: auto;" />
   <img src="Scandinavian Designs logo.png" alt="Scandinavian Designs" style="height: 62px; width: auto;" />
@@ -60,6 +61,22 @@
   </div>
   <div class="experience-bg-wrapper">
     <div class="experience-list">
+    <div class="experience-card">
+      <div class="exp-header">
+        <img src="handshake-logo.png" alt="Handshake AI logo">
+        <div>
+          <h3>Electrical Engineering Specialist</h3>
+          <p><em>Handshake AI | Contract | May 2026 – Present</em></p>
+        </div>
+      </div>
+      <ul>
+        <li>Designed and validated SPICE/Qucs-S simulations for analog, RF, audio, sensor, and power electronics circuits.</li>
+        <li>Developed advanced electrical engineering research and evaluation tasks for frontier AI model training, integrating circuit diagnostics, simulation, verification, and debugging.</li>
+        <li>Built discrete-component models using op-amps, BJTs, MOSFETs, diodes, LC networks, and sensor bridges.</li>
+        <li>Designed weighted evaluation rubrics with atomic, independently verifiable criteria to assess AI model accuracy, reasoning, tool proficiency, and critical failure modes.</li>
+      </ul>
+    </div>
+
     <!-- Job Entry -->
     <div class="experience-card">
         <div class="exp-header">
@@ -73,6 +90,8 @@
         <li>Operated and programmed CNC laser systems to produce precision components per technical specifications.</li>
         <li>Enhanced production efficiency by optimizing laser settings, reducing cycle times by 80%.</li>
          <li>Implemented process improvements, leading to 85% reduction in material waste</li>
+        <li>Operating and monitoring automated technologies used in the assembly process</li>
+        <li>Exceptional hand-eye coordination for precision assembly of electronic/mechanical components</li>
       </ul>
     </div>
 
@@ -129,7 +148,7 @@
   <div class="section-heading">
     <h2 class="eyebrowH"> Engineering Projects </h2>
     <p class="section-lead">
-      A visual collection of automation, PCB design, quality inspection, and CAD projects using
+      A visual collection of automation, semiconductor fabrication, PCB design, quality inspection, and CAD projects using
       real screenshots, diagrams, photos, test results, and demo videos.
     </p>
   </div>
@@ -139,6 +158,7 @@
     <button data-filter="automation" type="button">Automation</button>
     <button data-filter="analog" type="button">Analog / PCB</button>
     <button data-filter="quality" type="button">Quality / SPC</button>
+    <button data-filter="fabrication" type="button">Semiconductor Fabrication</button>
     <button data-filter="cad" type="button">CAD / Mechanical</button>
   </div>
 
@@ -262,7 +282,340 @@
     </article>
 
     <!-- =========================================================
-         PROJECT 2: ACS712 SIGNAL CONDITIONING PCB
+         PROJECT 2: ISOLATED AC-TO-DC SWITCHING POWER SUPPLY
+         ========================================================= -->
+    <article class="project-card project-featured analog pcb pe-project"
+             id="power-electronics" aria-labelledby="pe-title">
+      <div class="pe-heading">
+        <h2 class="pe-category">Power Electronics | Hardware Design </h2>
+        <h3 id="pe-title">Isolated AC-to-DC Switching Power Supply</h3>
+        <p class="pe-subtitle">Design, simulation, PCB development, and hardware bring-up</p>
+      </div>
+
+      <div class="pe-top">
+        <div class="pe-photos" aria-label="Power supply project photographs">
+          <figure class="pe-feature">
+            <a class="pe-feature-link" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener">
+              <img class="pe-feature-img" src="Power/PE_PCBFULL.jpg" alt="Complete AC-to-DC power supply prototype">
+            </a>
+            <figcaption class="pe-feature-caption">
+              <span class="pe-caption-text" aria-live="polite">Complete prototype</span>
+              <button class="pe-slideshow-toggle" type="button" aria-label="Pause slideshow autoplay" aria-pressed="false" hidden>Pause</button>
+            </figcaption>
+          </figure>
+
+          <div class="pe-thumbs" aria-label="Select a project photograph">
+            <a class="pe-thumb" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener" aria-current="true" data-pe-caption="Complete prototype" data-pe-alt="Complete AC-to-DC power supply prototype">
+              <img src="Power/PE_PCBFULL.jpg" alt="Complete prototype" loading="lazy"><span>Complete prototype</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_PCB1.jpg" target="_blank" rel="noopener" data-pe-caption="PCB1 | AC input" data-pe-alt="Assembled AC input and protection board">
+              <img src="Power/PE_PCB1.jpg" alt="PCB1 AC input board" loading="lazy"><span>PCB1 | AC input</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_PCB2.jpg" target="_blank" rel="noopener" data-pe-caption="PCB2 | DC regulator" data-pe-alt="Assembled DC regulator board">
+              <img src="Power/PE_PCB2.jpg" alt="PCB2 DC regulator board" loading="lazy"><span>PCB2 | DC regulator</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_Trouble1.jpg" target="_blank" rel="noopener" data-pe-caption="Hardware debugging" data-pe-alt="Power supply hardware testing and troubleshooting">
+              <img src="Power/PE_Trouble1.jpg" alt="Hardware debugging" loading="lazy"><span>Hardware debugging</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_Mil.jpg" target="_blank" rel="noopener" data-pe-caption="4.996 V measured" data-pe-alt="Measured DC output voltage of 4.996 volts">
+              <img src="Power/PE_Mil.jpg" alt="Measured DC output voltage" loading="lazy"><span>4.996 V measured</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pe-description">
+          <div class="pe-specs">
+            <div><span>Input</span><strong>120 VAC</strong></div>
+            <div><span>Output target</span><strong>1-24 VDC</strong></div>
+            <div><span>Simulated design point</span><strong>96 W <small>24 V / 4 A</small></strong></div>
+            <div><span>Switching frequency</span><strong>250 kHz</strong></div>
+          </div>
+          <div class="pe-copy">
+            <h4>Problem</h4>
+            <p>Develop an isolated, adjustable DC power supply for electronics testing and prototype development.</p>
+            <h4>Engineering Solution</h4>
+            <p>Designed a two-board architecture combining protected AC input, transformer isolation, full-wave rectification, and LM5146 synchronous buck regulation. Developed and assembled custom PCBs, including a four-layer power regulation board with feedback compensation and protection circuitry.</p>
+            <h4>Results</h4>
+            <p>PSpice simulation demonstrated the 24 V, 4 A design point. Initial hardware bring-up confirmed adjustable DC output, including a measured <strong>4.996 V</strong>. Full-load hardware qualification remains future work.</p>
+          </div>
+          <div class="pe-validation">
+            <h4>Remaining Hardware Validation</h4>
+            <ul>
+              <li><strong>Full-load qualification</strong><span>Test the 24 V / 4 A design point under load.</span></li>
+              <li><strong>Output quality</strong><span>Measure regulation and ripple across the adjustable range.</span></li>
+              <li><strong>Thermal performance</strong><span>Monitor component temperatures during sustained operation.</span></li>
+            </ul>
+            <p>Additional full-load hardware validation.</p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="pe-architecture">
+        <div class="pe-architecture-heading">
+          <h4>System Architecture</h4>
+          <a href="Power/PE_Diagam.png" target="_blank" rel="noopener">View full diagram</a>
+        </div>
+        <a class="pe-diagram-link" href="Power/PE_Diagam.png" target="_blank" rel="noopener">
+          <img src="Power/PE_Diagam.png" alt="Isolated AC-to-DC power supply system architecture" loading="lazy">
+        </a>
+        <figcaption>Two-board power conversion architecture with isolated AC front end and closed-loop DC regulation.</figcaption>
+      </figure>
+
+      <div class="pe-technical">
+        <section class="pe-evidence-group" aria-labelledby="pe-schematics">
+          <h4 id="pe-schematics">PCB Schematics and Layouts</h4>
+          <div class="pe-evidence-grid">
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Sch1.png" alt="PCB1 AC input schematic" loading="lazy">
+              <figcaption>
+                <strong>PCB1 Schematic</strong>
+                <span>AC mains input and protection circuitry</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Sch1Layer.png" alt="PCB1 layout" loading="lazy">
+              <figcaption>
+                <strong>PCB1 Layout</strong>
+                <span>AC input board routing and placement</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Sch2.png" alt="PCB2 synchronous buck schematic" loading="lazy">
+              <figcaption>
+                <strong>PCB2 Schematic</strong>
+                <span>Rectification, control, and voltage regulation</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Sch2Layer.png" alt="PCB2 four-layer layout" loading="lazy">
+              <figcaption>
+                <strong>PCB2 Four-Layer Layout</strong>
+                <span>Power routing, ground plane, and control circuitry</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="pe-evidence-group" aria-labelledby="pe-simulation">
+          <h4 id="pe-simulation">PSpice Simulation and Verification</h4>
+          <div class="pe-evidence-grid">
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_BRI.png" alt="Rectifier and DC bus simulation" loading="lazy">
+              <figcaption>
+                <strong>Rectifier and DC Bus</strong>
+                <span>Simulated transformer and rectified DC bus</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_SW.png" alt="Switching control simulation" loading="lazy">
+              <figcaption>
+                <strong>Switching Control</strong>
+                <span>High-side and low-side gate-drive signals</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Vout.png" alt="Output voltage and inductor current" loading="lazy">
+              <figcaption>
+                <strong>Output Regulation</strong>
+                <span>Simulated 24 V output and inductor current waveforms</span>
+              </figcaption>
+            </figure>
+            <figure class="pe-evidence-item">
+              <img src="Power/PE_Param.png" alt="Power converter operating parameters" loading="lazy">
+              <figcaption>
+                <strong>Load Current and Control</strong>
+                <span>Simulated load current near 4 A and control-node responses</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <h4 class="pe-tools-heading">Applied Engineering Skills and Tools</h4>
+      <ul class="pe-skills" aria-label="Power electronics engineering skills and tools">
+        <li>KiCad</li><li>PSpice</li><li>Fusion 360</li><li>Multilayer PCB Design</li><li>Power Conversion</li><li>Feedback Control</li><li>Hardware Debugging</li>
+      </ul>
+    </article>
+
+    <!-- =========================================================
+         PROJECT 3: NMOS FABRICATION AND CHARACTERIZATION
+         ========================================================= -->
+    <article class="project-card project-featured semiconductor fabrication ic-project"
+             id="ic-fabrication" aria-labelledby="ic-title">
+      <div class="ic-heading">
+        <p class="ic-category">Semiconductor Processing · Device Characterization · Fall 2026</p>
+        <h3 id="ic-title">NMOS Fabrication &amp; Electrical Characterization</h3>
+        <p class="ic-subtitle">EE 480-01 · Minnesota State University, Mankato</p>
+      </div>
+
+      <div class="ic-top">
+        <div class="ic-photos" aria-label="Fabrication project photographs">
+          <figure class="ic-feature">
+            <a class="ic-feature-link" href="Fabrication/IC_Met2.jpg" target="_blank" rel="noopener"
+               aria-label="View full-size Metallization image">
+              <img class="ic-feature-img" src="Fabrication/IC_Met2.jpg"
+                   alt="Patterned NBS-4 wafer test structures" width="2040" height="1530">
+            </a>
+            <figcaption class="ic-feature-caption">
+              <span class="ic-caption-text" aria-live="polite">Metallization</span>
+              <button class="ic-slideshow-toggle" type="button" aria-label="Pause slideshow autoplay"
+                      aria-pressed="false" hidden>Pause</button>
+            </figcaption>
+          </figure>
+
+          <div class="ic-thumbs" aria-label="Select a fabrication photograph">
+            <a class="ic-thumb" href="Fabrication/IC_Met2.jpg" target="_blank" rel="noopener"
+               aria-current="true" data-ic-caption="Metallization"
+               data-ic-alt="Patterned NBS-4 wafer test structures">
+              <img src="Fabrication/IC_Met2.jpg" alt="Wafer metallization" width="2040" height="1530" loading="lazy">
+              <span>Metallization</span>
+            </a>
+            <a class="ic-thumb" href="Fabrication/IC_Equ.jpg" target="_blank" rel="noopener"
+               data-ic-caption="Cleanroom processing"
+               data-ic-alt="Photolithography using the Quintel 4006 mask aligner">
+              <img src="Fabrication/IC_Equ.jpg" alt="Cleanroom photolithography" width="828" height="1095" loading="lazy">
+              <span>Cleanroom processing</span>
+            </a>
+            <a class="ic-thumb" href="Fabrication/IC_Met1.jpg" target="_blank" rel="noopener"
+               data-ic-caption="Wafer test pattern"
+               data-ic-alt="Optical view of patterned wafer test structures">
+              <img src="Fabrication/IC_Met1.jpg" alt="Wafer test pattern" width="2040" height="1530" loading="lazy">
+              <span>Wafer test pattern</span>
+            </a>
+            <a class="ic-thumb" href="Fabrication/EE480-01_WithGateOxide.jpg" target="_blank" rel="noopener"
+               data-ic-caption="Gate oxide"
+               data-ic-alt="1000x optical micrograph after gate oxidation">
+              <img src="Fabrication/EE480-01_WithGateOxide.jpg" alt="Gate oxide structure" width="2040" height="1530" loading="lazy">
+              <span>Gate oxide</span>
+            </a>
+            <a class="ic-thumb" href="Fabrication/IC_groovestain.jpg" target="_blank" rel="noopener"
+               data-ic-caption="Junction metrology"
+               data-ic-alt="Groove staining and junction depth measurements">
+              <img src="Fabrication/IC_groovestain.jpg" alt="Junction depth measurement" width="2040" height="1530" loading="lazy">
+              <span>Junction metrology</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="ic-description">
+          <div class="ic-specs">
+            <div><span>Starting substrate</span><strong>p-type (100) Si</strong></div>
+            <div><span>Mask levels</span><strong>4 <small>lithography stages</small></strong></div>
+            <div><span>Measured gate oxide (G witness)</span><strong>54.276 nm</strong></div>
+            <div><span>Estimated junction depth (D)</span><strong>0.414 µm</strong></div>
+          </div>
+          <div class="ic-copy">
+            <h4>Objective</h4>
+            <p>Fabricate a planar n-channel MOSFET and NBS-4 test structures on a silicon wafer, then evaluate fabrication quality and electrical behavior.</p>
+            <h4>Engineering Process</h4>
+            <p>Completed supervised cleanroom processing through thermal oxidation, four mask levels, phosphorus diffusion, gate and contact-window etching, and aluminum patterning. Used optical microscopy, oxide-thickness metrology, junction staining, and Sentaurus TCAD to evaluate process results. Aluminum deposition was instructor-operated.</p>
+            <h4>Results &amp; Troubleshooting</h4>
+            <p>Gate-oxide witness G measured <strong>54.276 nm</strong> compared with a predicted thickness of 53.54 nm. Optical metrology documented patterned features down to 6.70 µm in the inspected test pattern. Final pulsed I–V testing showed abnormal electrical behavior, prompting investigation of device isolation, metallization, test configuration, and current compliance. Normal enhancement-mode NMOS operation was not established.</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="ic-process" aria-labelledby="ic-process-title">
+        <h4 id="ic-process-title">Fabrication Process — Cross-Sectional Evolution</h4>
+        <div class="ic-process-grid">
+          <figure class="ic-evidence-item">
+            <a href="Fabrication/IC_Front.png" target="_blank" rel="noopener">
+              <img src="Fabrication/IC_Front.png" alt="NMOS front-end fabrication cross sections" width="865" height="628" loading="lazy">
+            </a>
+            <figcaption><strong>Front-End Processing</strong><span>Field oxidation, phosphorus diffusion, drive-in, gate-window etching, and dry gate oxidation.</span></figcaption>
+          </figure>
+          <figure class="ic-evidence-item">
+            <a href="Fabrication/IC_Back.png" target="_blank" rel="noopener">
+              <img src="Fabrication/IC_Back.png" alt="NMOS back-end fabrication cross sections" width="888" height="653" loading="lazy">
+            </a>
+            <figcaption><strong>Back-End Processing</strong><span>Contact openings, aluminum deposition, metal lithography, etching, and intended final device structure.</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="ic-technical">
+        <section class="ic-details">
+          <h4 class="ic-details-heading"><span>Gate-Window Lithography &amp; Oxide Growth</span></h4>
+          <div class="ic-evidence-grid">
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/EE480-01_BeforeGateEtch.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/EE480-01_BeforeGateEtch.jpg" alt="Gate window before etching" width="2040" height="1530" loading="lazy">
+              </a>
+              <figcaption><strong>Before Gate Etch</strong><span>Measured gate-window dimensions: 51.47 × 83.60 µm.</span></figcaption>
+            </figure>
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/EE480-01_WithGateOxide.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/EE480-01_WithGateOxide.jpg" alt="Device structure after gate oxidation" width="2040" height="1530" loading="lazy">
+              </a>
+              <figcaption><strong>After Dry Gate Oxidation</strong><span>Optical inspection following gate oxidation. Witness G oxide thickness: 54.276 nm.</span></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="ic-details">
+          <h4 class="ic-details-heading"><span>Contact-Window Inspection &amp; Dimensional Metrology</span></h4>
+          <div class="ic-evidence-grid">
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_Window_Before.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_Window_Before.jpg" alt="Contact pattern before oxide etching" width="2040" height="1530" loading="lazy">
+              </a>
+              <figcaption><strong>Contact Pattern Before Etching</strong><span>Section 01 dimensional measurements, including a feature width of 6.70 µm.</span></figcaption>
+            </figure>
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_Window_After.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_Window_After.jpg" alt="Contact pattern after buffered oxide etching" width="2040" height="1530" loading="lazy">
+              </a>
+              <figcaption><strong>Contact Pattern After Etching</strong><span>Shared Section 02 specimen, illustrating post-etch contact geometry; not the same specimen as the preceding image.</span></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="ic-details">
+          <h4 class="ic-details-heading"><span>Sentaurus TCAD Simulation</span></h4>
+          <div class="ic-evidence-grid">
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_TCAD.png" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_TCAD.png" alt="Sentaurus Workbench process simulation" width="970" height="610" loading="lazy">
+              </a>
+              <figcaption><strong>Sentaurus Workbench</strong><span>Wet oxidation simulation setup and substrate-doping scenarios.</span></figcaption>
+            </figure>
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_TCAD_Plot2.png" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_TCAD_Plot2.png" alt="Simulated boron concentration profile" width="885" height="593" loading="lazy">
+              </a>
+              <figcaption><strong>Boron Concentration Profile</strong><span>Simulated boron redistribution and silicon/oxide regions following wet thermal oxidation.</span></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="ic-details">
+          <h4 class="ic-details-heading"><span>Electrical Characterization &amp; Root-Cause Analysis</span></h4>
+          <div class="ic-evidence-grid">
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_Result1.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_Result1.jpg" alt="Measured NMOS pulsed I-V response" width="828" height="789" loading="lazy">
+              </a>
+              <figcaption><strong>NMOS Pulsed I–V Characterization</strong><span>Abnormal measured response with drain current near 10 mA and gate current approaching −100 mA in the displayed negative-gate-voltage interval.</span></figcaption>
+            </figure>
+            <figure class="ic-evidence-item">
+              <a href="Fabrication/IC_Result2.jpg" target="_blank" rel="noopener">
+                <img src="Fabrication/IC_Result2.jpg" alt="Keithley semiconductor characterization system" width="828" height="618" loading="lazy">
+              </a>
+              <figcaption><strong>Electrical Characterization Setup</strong><span>Keithley 4200A-SCS semiconductor analyzer. Test configuration, compliance, and device isolation require further investigation.</span></figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <h4 class="ic-skills-heading">Applied Engineering Skills and Tools</h4>
+      <ul class="ic-skills" aria-label="Tools and engineering skills">
+        <li>Cleanroom Processing</li><li>Photolithography</li><li>Thermal Oxidation</li>
+        <li>Phosphorus Diffusion</li><li>Wet Etching</li><li>Optical Metrology</li>
+        <li>Sentaurus TCAD</li><li>Electrical Characterization</li><li>Process Troubleshooting</li>
+      </ul>
+    </article>
+
+    <!-- =========================================================
+         PROJECT 4: ACS712 SIGNAL CONDITIONING PCB
          ========================================================= -->
     <article class="project-card analog pcb embedded">
       <div class="project-layout">
@@ -374,11 +727,11 @@
     </article>
 
     <!-- =========================================================
-         Past under Here! PROJECT 3: AUTOMATED RESISTOR INSPECTION FIXTURE
+         ARCHIVED: AUTOMATED RESISTOR INSPECTION FIXTURE
          ========================================================= -->
 
     <!-- =========================================================
-         PROJECT 4: PLC Stand and ROTARY TURNTABLE CAD ASSEMBLY
+         PROJECT 5: PLC Stand and ROTARY TURNTABLE CAD ASSEMBLY
          ========================================================= -->
     <article class="project-card cad mechatronics automation">
       <div class="project-layout">
