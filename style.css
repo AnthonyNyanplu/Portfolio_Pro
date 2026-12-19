@@ -953,7 +953,8 @@ footer {
 #projects .pe-architecture { margin:18px 0 0; padding:13px; background:var(--pe-panel); border:1px solid var(--pe-line); border-radius:12px; }
 .pe-architecture-heading { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin:0 2px 10px; }
 #projects .pe-architecture-heading h4 { margin: 0; }
-.pe-architecture-heading a {
+.pe-architecture-heading a,
+.pe-evidence-link {
   color: var(--pe-accent);
   font-weight: 700;
   font-size: .82rem;
@@ -1007,7 +1008,13 @@ footer {
   font-size: 0.82rem;
   line-height: 1.45;
 }
-.pe-architecture-heading a:focus-visible {
+.pe-evidence-link {
+  display: inline-block;
+  margin-top: .5rem;
+}
+
+.pe-architecture-heading a:focus-visible,
+.pe-evidence-link:focus-visible {
   outline: 2px solid var(--pe-accent);
   outline-offset: 2px;
 }
