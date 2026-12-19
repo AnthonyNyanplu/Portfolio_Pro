@@ -41,8 +41,8 @@
       <div class="gallery-grid">
         <img src="Exp-background1.png" alt="Project Photo 1" style="max-width:200px; margin:10px; width: auto;" />
         <img src="TE-pic1.png" alt="Project Photo 2" style="max-width:200px; margin:10px; width: auto;" />
-        <img src="pic2.png" alt="Electronics prototyping bench with test equipment and a circuit prototype" style="max-width:200px; margin:10px; width: auto;" />
         <img src="Exp.JPG" alt="Project Photo 4" style="max-width:200px; margin:10px; width: auto;" />
+         <img src="pic2.png" alt="Electronics prototyping bench with test equipment and a circuit prototype" style="max-width:200px; margin:10px; width: auto;" />
         <img src="Fabrication/IC_PPE.jpg" alt="Cleanroom PPE worn during IC fabrication" style="max-width:200px; margin:10px; width: auto;" />
          <img src="B4.JPG" alt="Project Photo 6" style="max-width:200px; margin:10px; width: auto;" />
         <!-- Add more images as needed -->
@@ -173,7 +173,7 @@
         <div class="project-visual-column">
           <figure class="project-hero-media">
             <video controls preload="metadata" poster="Full_2.JPG">
-              <source src="PLC2_2.mp4" type="video/mp4">
+              <source src="PLC2.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
             <figcaption>Full Functional System: Automated Indexing, Cup Detection, and Timed Filling Sequence.</figcaption>
@@ -287,27 +287,57 @@
     <article class="project-card project-featured analog pcb pe-project"
              id="power-electronics" aria-labelledby="pe-title">
       <div class="pe-heading">
-        <p class="pe-category">Power Electronics | Hardware Design | Fall 2026</p>
+        <h2 class="pe-category">Power Electronics | Hardware Design </h2>
         <h3 id="pe-title">Isolated AC-to-DC Switching Power Supply</h3>
         <p class="pe-subtitle">Design, simulation, PCB development, and hardware bring-up</p>
       </div>
+
       <div class="pe-top">
         <div class="pe-photos" aria-label="Power supply project photographs">
           <figure class="pe-feature">
-            <a class="pe-feature-link" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener"><img class="pe-feature-img" src="Power/PE_PCBFULL.jpg" alt="Complete AC-to-DC power supply prototype"></a>
-            <figcaption class="pe-feature-caption"><span class="pe-caption-text" aria-live="polite">Complete prototype</span><button class="pe-slideshow-toggle" type="button" aria-label="Pause slideshow autoplay" aria-pressed="false" hidden>Pause</button></figcaption>
+            <a class="pe-feature-link" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener">
+              <img class="pe-feature-img" src="Power/PE_PCBFULL.jpg" alt="Complete AC-to-DC power supply prototype">
+            </a>
+            <figcaption class="pe-feature-caption">
+              <span class="pe-caption-text" aria-live="polite">Complete prototype</span>
+              <button class="pe-slideshow-toggle" type="button" aria-label="Pause slideshow autoplay" aria-pressed="false" hidden>Pause</button>
+            </figcaption>
           </figure>
+
           <div class="pe-thumbs" aria-label="Select a project photograph">
-            <a class="pe-thumb" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener" aria-current="true" data-pe-caption="Complete prototype" data-pe-alt="Complete AC-to-DC power supply prototype"><img src="Power/PE_PCBFULL.jpg" alt="Complete prototype" loading="lazy"><span>Complete prototype</span></a>
-            <a class="pe-thumb" href="Power/PE_PCB1.jpg" target="_blank" rel="noopener" data-pe-caption="PCB1 | AC input" data-pe-alt="Assembled AC input and protection board"><img src="Power/PE_PCB1.jpg" alt="PCB1 AC input board" loading="lazy"><span>PCB1 | AC input</span></a>
-            <a class="pe-thumb" href="Power/PE_PCB2.jpg" target="_blank" rel="noopener" data-pe-caption="PCB2 | DC regulator" data-pe-alt="Assembled DC regulator board"><img src="Power/PE_PCB2.jpg" alt="PCB2 DC regulator board" loading="lazy"><span>PCB2 | DC regulator</span></a>
-            <a class="pe-thumb" href="Power/PE_Trouble1.jpg" target="_blank" rel="noopener" data-pe-caption="Hardware debugging" data-pe-alt="Power supply hardware testing and troubleshooting"><img src="Power/PE_Trouble1.jpg" alt="Hardware debugging" loading="lazy"><span>Hardware debugging</span></a>
-            <a class="pe-thumb" href="Power/PE_Mil.jpg" target="_blank" rel="noopener" data-pe-caption="4.996 V measured" data-pe-alt="Measured DC output voltage of 4.996 volts"><img src="Power/PE_Mil.jpg" alt="Measured DC output voltage" loading="lazy"><span>4.996 V measured</span></a>
+            <a class="pe-thumb" href="Power/PE_PCBFULL.jpg" target="_blank" rel="noopener" aria-current="true" data-pe-caption="Complete prototype" data-pe-alt="Complete AC-to-DC power supply prototype">
+              <img src="Power/PE_PCBFULL.jpg" alt="Complete prototype" loading="lazy"><span>Complete prototype</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_PCB1.jpg" target="_blank" rel="noopener" data-pe-caption="PCB1 | AC input" data-pe-alt="Assembled AC input and protection board">
+              <img src="Power/PE_PCB1.jpg" alt="PCB1 AC input board" loading="lazy"><span>PCB1 | AC input</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_PCB2.jpg" target="_blank" rel="noopener" data-pe-caption="PCB2 | DC regulator" data-pe-alt="Assembled DC regulator board">
+              <img src="Power/PE_PCB2.jpg" alt="PCB2 DC regulator board" loading="lazy"><span>PCB2 | DC regulator</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_Trouble1.jpg" target="_blank" rel="noopener" data-pe-caption="Hardware debugging" data-pe-alt="Power supply hardware testing and troubleshooting">
+              <img src="Power/PE_Trouble1.jpg" alt="Hardware debugging" loading="lazy"><span>Hardware debugging</span>
+            </a>
+            <a class="pe-thumb" href="Power/PE_Mil.jpg" target="_blank" rel="noopener" data-pe-caption="4.996 V measured" data-pe-alt="Measured DC output voltage of 4.996 volts">
+              <img src="Power/PE_Mil.jpg" alt="Measured DC output voltage" loading="lazy"><span>4.996 V measured</span>
+            </a>
           </div>
         </div>
+
         <div class="pe-description">
-          <div class="pe-specs"><div><span>Input</span><strong>120 VAC</strong></div><div><span>Output target</span><strong>1-24 VDC</strong></div><div><span>Simulated design point</span><strong>96 W <small>24 V / 4 A</small></strong></div><div><span>Switching frequency</span><strong>250 kHz</strong></div></div>
-          <div class="pe-copy"><h4>Problem</h4><p>Develop an isolated, adjustable DC power supply for electronics testing and prototype development.</p><h4>Engineering Solution</h4><p>Designed a two-board architecture combining protected AC input, transformer isolation, full-wave rectification, and LM5146 synchronous buck regulation. Developed and assembled custom PCBs, including a four-layer power regulation board with feedback compensation and protection circuitry.</p><h4>Results</h4><p>PSpice simulation demonstrated the 24 V, 4 A design point. Initial hardware bring-up confirmed adjustable DC output, including a measured <strong>4.996 V</strong>. Full-load hardware qualification remains future work.</p></div>
+          <div class="pe-specs">
+            <div><span>Input</span><strong>120 VAC</strong></div>
+            <div><span>Output target</span><strong>1-24 VDC</strong></div>
+            <div><span>Simulated design point</span><strong>96 W <small>24 V / 4 A</small></strong></div>
+            <div><span>Switching frequency</span><strong>250 kHz</strong></div>
+          </div>
+          <div class="pe-copy">
+            <h4>Problem</h4>
+            <p>Develop an isolated, adjustable DC power supply for electronics testing and prototype development.</p>
+            <h4>Engineering Solution</h4>
+            <p>Designed a two-board architecture combining protected AC input, transformer isolation, full-wave rectification, and LM5146 synchronous buck regulation. Developed and assembled custom PCBs, including a four-layer power regulation board with feedback compensation and protection circuitry.</p>
+            <h4>Results</h4>
+            <p>PSpice simulation demonstrated the 24 V, 4 A design point. Initial hardware bring-up confirmed adjustable DC output, including a measured <strong>4.996 V</strong>. Full-load hardware qualification remains future work.</p>
+          </div>
           <div class="pe-validation">
             <h4>Remaining Hardware Validation</h4>
             <ul>
@@ -315,11 +345,22 @@
               <li><strong>Output quality</strong><span>Measure regulation and ripple across the adjustable range.</span></li>
               <li><strong>Thermal performance</strong><span>Monitor component temperatures during sustained operation.</span></li>
             </ul>
-            <p>These checks are planned; full-load hardware performance has not yet been verified.</p>
+            <p>Additional full-load hardware validation.</p>
           </div>
         </div>
       </div>
-      <figure class="pe-architecture"><div class="pe-architecture-heading"><h4>System Architecture</h4><a href="Power/PE_Diagam.png" target="_blank" rel="noopener">View full diagram</a></div><a class="pe-diagram-link" href="Power/PE_Diagam.png" target="_blank" rel="noopener"><img src="Power/PE_Diagam.png" alt="Isolated AC-to-DC power supply system architecture" loading="lazy"></a><figcaption>Two-board power conversion architecture with isolated AC front end and closed-loop DC regulation.</figcaption></figure>
+
+      <figure class="pe-architecture">
+        <div class="pe-architecture-heading">
+          <h4>System Architecture</h4>
+          <a href="Power/PE_Diagam.png" target="_blank" rel="noopener">View full diagram</a>
+        </div>
+        <a class="pe-diagram-link" href="Power/PE_Diagam.png" target="_blank" rel="noopener">
+          <img src="Power/PE_Diagam.png" alt="Isolated AC-to-DC power supply system architecture" loading="lazy">
+        </a>
+        <figcaption>Two-board power conversion architecture with isolated AC front end and closed-loop DC regulation.</figcaption>
+      </figure>
+
       <div class="pe-technical">
         <section class="pe-evidence-group" aria-labelledby="pe-schematics">
           <h4 id="pe-schematics">PCB Schematics and Layouts</h4>
@@ -388,7 +429,11 @@
           </div>
         </section>
       </div>
-      <h4 class="pe-tools-heading">Applied Engineering Skills and Tools</h4><ul class="pe-skills" aria-label="Power electronics engineering skills and tools"><li>KiCad</li><li>PSpice</li><li>Fusion 360</li><li>Multilayer PCB Design</li><li>Power Conversion</li><li>Feedback Control</li><li>Hardware Debugging</li></ul>
+
+      <h4 class="pe-tools-heading">Applied Engineering Skills and Tools</h4>
+      <ul class="pe-skills" aria-label="Power electronics engineering skills and tools">
+        <li>KiCad</li><li>PSpice</li><li>Fusion 360</li><li>Multilayer PCB Design</li><li>Power Conversion</li><li>Feedback Control</li><li>Hardware Debugging</li>
+      </ul>
     </article>
 
     <!-- =========================================================
@@ -399,7 +444,7 @@
       <div class="ic-heading">
         <p class="ic-category">Semiconductor Processing · Device Characterization · Fall 2026</p>
         <h3 id="ic-title">NMOS Fabrication &amp; Electrical Characterization</h3>
-        <p class="ic-subtitle">EE 480-01 · Labs 2–16 · Minnesota State University, Mankato</p>
+        <p class="ic-subtitle">EE 480-01 · Minnesota State University, Mankato</p>
       </div>
 
       <div class="ic-top">
@@ -777,12 +822,11 @@
           I focus on finding root causes, improving processes, and building solutions that are reliable, testable, and easy to validate. Through projects in embedded systems, circuit design, PLC automation, CAD modeling, and test development, I enjoy turning conceptual ideas into working devices and prototypes while continuing to grow toward R&amp;D and Electronic Engineering roles.
         </p>
         <div class="about-highlights" aria-label="Engineering focus areas">
-          <span>Electronic Engineer</span>
-          <span>Electrical Engineer</span>
-          <span>Control Engineer</span>
-          <span>R&D Engineeer</span>
+          <span>Embedded Systems</span>
+          <span>PCB Design</span>
+          <span>PLC Automation</span>
+          <span>CAD Modeling</span>
           <span>Test Validation</span>
-          <span>Medical Device</span>
         </div>
       </div>
     </section>
