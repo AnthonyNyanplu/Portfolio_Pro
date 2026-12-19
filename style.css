@@ -876,7 +876,7 @@ footer {
   margin: 0 0 22px;
   text-align: center;
 }
-.pe-category { color:var(--pe-accent); font-size:.76rem; font-weight:700; margin:0 0 6px; }
+.pe-category { color:var(--pe-accent); font-size:.95rem; font-weight:700; margin:0 0 6px; }
 .pe-project #pe-title {
   line-height: 1.16;
   text-align: center;
@@ -1053,7 +1053,7 @@ footer {
 .ic-project .ic-category {
   margin: 0 0 6px;
   color: var(--ic-accent);
-  font-size: .76rem;
+  font-size: .95rem;
   font-weight: 700;
 }
 .ic-project #ic-title {
