@@ -877,6 +877,18 @@ footer {
   margin: 0 0 22px;
   text-align: center;
 }
+.project-professional-summary {
+  margin: 0 0 18px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  line-height: 1.55;
+  text-align: center;
+}
+.pe-professional-summary {
+  color: var(--pe-ink);
+  background: var(--pe-panel);
+  border: 1px solid var(--pe-line);
+}
 .pe-category { color:var(--pe-accent); font-size:.95rem; font-weight:700; margin:0 0 6px; }
 .pe-project #pe-title {
   line-height: 1.16;
@@ -1067,6 +1079,11 @@ footer {
   margin: 7px 0 0;
   color: var(--ic-muted);
   font-size: .98rem;
+}
+.ic-professional-summary {
+  color: var(--ic-ink);
+  background: var(--ic-panel);
+  border: 1px solid var(--ic-line);
 }
 .ic-project .ic-top {
   display: grid;
