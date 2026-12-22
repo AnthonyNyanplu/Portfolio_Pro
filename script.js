@@ -10,7 +10,7 @@ function toggleDarkMode() {
 }
 
 // Filter projects by category.
-// Works with buttons that use data-filter="automation", "analog", "quality", "cad", or "all".
+// Works with buttons that use data-filter="automation", "analog", "fabrication", "cad", or "all".
 function filterProjects(category) {
   const cards = document.querySelectorAll('.project-card');
   let visibleCount = 0;
@@ -286,15 +286,6 @@ document.addEventListener('DOMContentLoaded', () => {
     image.parentNode.insertBefore(link, image);
     link.appendChild(image);
   });
-});
-
-// Optional helper for future resume-download analytics or accessibility actions.
-document.addEventListener('click', event => {
-  const target = event.target;
-
-  if (target && target.matches && target.matches('.resume-button')) {
-    // Placeholder for future actions.
-  }
 });
 
 // Play and loop project video demos while hovered or focused

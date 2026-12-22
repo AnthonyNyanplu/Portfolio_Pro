@@ -54,7 +54,7 @@ img, svg { max-width: 100%; height: auto; display: block; }
 
 /* Navigation Styles */
 nav a:visited {
-  color: pink;
+  color: inherit;
   background-color: transparent;
   text-decoration: none;
 }
